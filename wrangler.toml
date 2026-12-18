@@ -1,0 +1,11 @@
+name = "kredo"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kredo-db"
+database_id = "9d03fabd-21c4-43be-ada9-aba7ba222b6d"
+
+[ai]
+binding = "AI"

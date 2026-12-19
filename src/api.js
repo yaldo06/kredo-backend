@@ -1,4 +1,3 @@
-```javascript
 import {
   json,
   badRequest,
@@ -535,4 +534,3 @@ export async function handleApiRoute(request, env, url) {
 
   return badRequest("Route API introuvable.", 404);
 }
-```

@@ -1,4 +1,3 @@
-```javascript
 import {
   formatFcfa,
   getAllSettings,
@@ -886,4 +885,3 @@ export async function handleTelegramWebhook(request, env) {
 
   return new Response("OK", { status: 200 });
 }
-```
